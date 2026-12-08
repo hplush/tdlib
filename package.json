@@ -1,6 +1,6 @@
 {
   "name": "@hplush/tdlib",
-  "version": "1.8.71",
+  "version": "1.8.72",
   "description": "TDLib, Telegram’s own library, as WebAssembly for Slow Reader",
   "license": "BSL-1.0",
   "repository": "hplush/tdlib",
