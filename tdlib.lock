@@ -9,8 +9,8 @@
     "version": "3.5.9"
   },
   "tdlib": {
-    "commit": "13dc0eb1222c037858df722cb0141ec436bb23b2",
-    "sha256": "49cb16e5ec0f8ccb620ec1c05b40ed12e95da13c64091c444fd9f0e85c3c6afc"
+    "commit": "61f2c63ee8aa0020f00d1d937b3eefb47a466767",
+    "sha256": "fcd5f5b6662615df385de420097a368845db6fbd50665c18061756dbf948bee1"
   },
   "zlib": {
     "sha256": "b99a0b86c0ba9360ec7e78c4f1e43b1cbdf1e6936c8fa0f6835c0cd694a495a1",
